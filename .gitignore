@@ -1,0 +1,10 @@
+# Tus respuestas y tu registro diario: son personales, nunca se suben
+datos/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Archivos de trabajo de ZCode
+.zcode/
